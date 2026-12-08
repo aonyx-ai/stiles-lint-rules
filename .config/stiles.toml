@@ -7,4 +7,4 @@ path = "."
 
 [[lints]]
 git = "https://github.com/aonyx-ai/stiles-aonyx-rules"
-rev = "2edd8edc4c6f7ab1add428557e8be324f660b591"
+rev = "7f3632a054a87e180f40c93360c8cd15daaabbaf"
